@@ -1,6 +1,5 @@
 # Locations
 
-One of the things that separate Calypso from other Visual Novel engines is the modeling of discrete locations by the underlying simulation. Locations are anywhere that characters can be within the story. Representing locations as individual simulation objects instead of simply background images allows us to simulate systems related to locations and track what characters mights be present
-when certain social exchanges occur.
+**Warning ⚠️**: _This information is TBD_
 
-All locations need to have a unique string ID that differentiates them from characters and other locations. Like other simulation objects, location information is also tracked in the `StoryDatabase`. 
+Calypso allows users to model explicit locations that the player can travel to and interact with characters. They are a core part of the underlying simulation. Users specify locations within Unity's editor and provide them with Ink dialogue scripts that control what types of stories are available within that location. Also, users can specify multiple location backgrounds that update with the time of day and can be selected using story tags.
