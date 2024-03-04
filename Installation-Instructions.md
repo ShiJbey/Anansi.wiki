@@ -2,32 +2,36 @@
 
 ## Third-Party Dependencies
 
-Anansi has the following third-party dependencies. You **do not** need to download them manually. Unity's package manager should handle automatically installing all required dependencies. We list the dependencies here for transparency.
+Anansi has the following third-party dependencies. These are installed by following the steps below.
 
 - [Ink-Unity-Integration](https://github.com/inkle/ink-unity-integration)
 - [TDRS](https://github.com/ShiJbey/TDRS/)
 
 ## Install from a GitHub URL (Recommended)
 
-These instructions cover adding this repository as a dependency within Unity's package manager. This is the recommended installation method because it facilitates dependency downloading when working on a game with collaborators.
+These instructions cover adding this repository as a dependency within Unity's package manager. This is the recommended installation method because it facilitates dependency downloading when working on a game with collaborators. Also, it ensures that all dependencies are also installed.
+
+Copy the following lines to the `dependencies` section of the `Packages/manifest.json` file in your Unity Project. If they already exist in the file, check that the version numbers are compatible.
+
+```text
+"com.inkle.ink-unity-integration": "https://github.com/inkle/ink-unity-integration.git#upm",
+"com.shijbey.tdrs": "https://github.com/ShiJbey/TDRS.git?path=/Packages/com.shijbey.tdrs#v2.0.0",
+"com.shijbey.anansi": "https://github.com/ShiJbey/Anansi.git?path=/Packages/com.shijbey.anansi#v1.0.0",
+```
+
+Alternatively, You could add each entry manually in the package manager window, but this requires more work.
 
 1. Open your project in Unity
 2. Open the package manager window by selecting `Window > Package Manager` in the top menu.
 3. Click the `+` icon in the top left, and select `Add package from git URL...`.
-4. Paste the following URL: `https://github.com/ShiJbey/Anansi.git?path=/Packages/com.shijbey.anansi#v1.0.0`
-5. This will install version `v1.0.0` to your project. If you want a different version change `v1.0.0` to any [tagged version](https://github.com/ShiJbey/Anansi/tags) 
-6. Wait, and you should see `Anansi` appear in the package manager window with a version matching your downloaded version.
+4. Paste a URL from those listed above and press `enter`.
+5. Repeat steps 2 and 3 with the remaining entries above until all packages are installed.
+6. You should see `Anansi` and its dependencies appear in the package manager window.
 7. Close the package manager window.
-
-Alternatively, you could add the following line directly to the `dependedncies` section of the `Packages/manifest.json` file in your Unity project. The same rules apply for when you want to download a different version.
-
-```text
-"com.shijbey.anansi": "https://github.com/ShiJbey/Anansi.git?path=/Packages/com.shijbey.anansi#v1.0.0"
-```
 
 ## Install from tarball
 
-These instructions cover downloading a tarball release and installing it within Unity's package manager.
+These instructions cover downloading a tarball release and installing it within Unity's package manager. This *does not* install Anansi's dependencies.
 
 1. Find your desired release on the [Releases Page](https://github.com/ShiJbey/Anansi/Releases).
 2. Download the `anasi_<VERSION>.tar.gz` from under the `Assets` dropdown (`<VERSION>` should correspond to your desired release version),
