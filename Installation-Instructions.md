@@ -31,7 +31,7 @@ Alternatively, You could add each entry manually in the package manager window, 
 
 ## Install from tarball
 
-These instructions cover downloading a tarball release and installing it within Unity's package manager. This *does not* install Anansi's dependencies.
+These instructions cover downloading a tarball release and installing it within Unity's package manager. This **does not** install Anansi's dependencies.
 
 1. Find your desired release on the [Releases Page](https://github.com/ShiJbey/Anansi/Releases).
 2. Download the `anasi_<VERSION>.tar.gz` from under the `Assets` dropdown (`<VERSION>` should correspond to your desired release version),
