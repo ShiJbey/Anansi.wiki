@@ -4,8 +4,8 @@
 
 Anansi has the following third-party dependencies. These are installed by following the steps below.
 
-- [Ink-Unity-Integration](https://github.com/inkle/ink-unity-integration)
-- [TDRS](https://github.com/ShiJbey/TDRS/)
+- [Ink-Unity-Integration](https://github.com/inkle/ink-unity-integration) version 1.1.8
+- [TDRS](https://github.com/ShiJbey/TDRS/) version 2.0.0
 
 ## Install from a GitHub URL (Recommended)
 
