@@ -4,4 +4,7 @@
 - [[Installation Instructions]]
 - [[Getting Started]]
 - [[How-to Guides]]
-- [[Reference Material]]
+- [[Characters]]
+- [[Locations]]
+- [[Actions]]
+- [[Storylets]]
