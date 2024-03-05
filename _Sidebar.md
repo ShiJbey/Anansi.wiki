@@ -4,6 +4,7 @@
 - [[Installation Instructions]]
 - [[Getting Started]]
 - [[How-to Guides]]
+- [[The Simulation]]
 - [[Characters]]
 - [[Locations]]
 - [[Actions]]
