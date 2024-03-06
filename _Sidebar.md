@@ -7,6 +7,5 @@
 - [[The Simulation]]
 - [[Characters]]
 - [[Locations]]
-- [[Actions]]
 - [[Storylets]]
 - [[Story Database]]
