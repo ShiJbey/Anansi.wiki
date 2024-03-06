@@ -1,3 +1,5 @@
+# Anansi's World Simulation
+
 ## The Time System
 
 Calypso's time system tracks the current day, week, weekday, and time of day. On each tick of the simulation, time advances to the next time of day. When the final time of day is reached, the date advances to the next day.
