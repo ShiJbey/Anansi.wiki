@@ -9,3 +9,4 @@
 - [[Locations]]
 - [[Actions]]
 - [[Storylets]]
+- [[Story Database]]
